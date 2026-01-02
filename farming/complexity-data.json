@@ -1,0 +1,4501 @@
+{
+  "project_name": "Tania Farm Management",
+  "total_files": 251,
+  "total_folders": 72,
+  "files": [
+    {
+      "name": "tania.go",
+      "path": "backend/tania.go",
+      "folder": "backend",
+      "language": "go",
+      "metrics": {
+        "lines": 2,
+        "functions": 0,
+        "nesting_depth": 0,
+        "file_size": 81,
+        "todo_count": 0,
+        "complexity_score": 0.33
+      }
+    },
+    {
+      "name": "main.go",
+      "path": "backend/cmd/taniad/main.go",
+      "folder": "backend/cmd/taniad",
+      "language": "go",
+      "metrics": {
+        "lines": 327,
+        "functions": 8,
+        "nesting_depth": 6,
+        "file_size": 10727,
+        "todo_count": 0,
+        "complexity_score": 73.33
+      }
+    },
+    {
+      "name": "config.go",
+      "path": "backend/config/config.go",
+      "folder": "backend/config",
+      "language": "go",
+      "metrics": {
+        "lines": 96,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 3239,
+        "todo_count": 0,
+        "complexity_score": 31.91
+      }
+    },
+    {
+      "name": "eventbus.go",
+      "path": "backend/src/eventbus/eventbus.go",
+      "folder": "backend/src/eventbus",
+      "language": "go",
+      "metrics": {
+        "lines": 20,
+        "functions": 3,
+        "nesting_depth": 1,
+        "file_size": 567,
+        "todo_count": 0,
+        "complexity_score": 13.07
+      }
+    },
+    {
+      "name": "repository.go",
+      "path": "backend/src/tasks/repository/repository.go",
+      "folder": "backend/src/tasks/repository",
+      "language": "go",
+      "metrics": {
+        "lines": 32,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 866,
+        "todo_count": 0,
+        "complexity_score": 16.53
+      }
+    },
+    {
+      "name": "task_read_repository.go",
+      "path": "backend/src/tasks/repository/sqlite/task_read_repository.go",
+      "folder": "backend/src/tasks/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 81,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 2892,
+        "todo_count": 0,
+        "complexity_score": 36.35
+      }
+    },
+    {
+      "name": "task_event_repository.go",
+      "path": "backend/src/tasks/repository/sqlite/task_event_repository.go",
+      "folder": "backend/src/tasks/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1124,
+        "todo_count": 0,
+        "complexity_score": 29.96
+      }
+    },
+    {
+      "name": "task_read_repository.go",
+      "path": "backend/src/tasks/repository/inmemory/task_read_repository.go",
+      "folder": "backend/src/tasks/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 23,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 662,
+        "todo_count": 0,
+        "complexity_score": 16.87
+      }
+    },
+    {
+      "name": "task_event_repository.go",
+      "path": "backend/src/tasks/repository/inmemory/task_event_repository.go",
+      "folder": "backend/src/tasks/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 867,
+        "todo_count": 0,
+        "complexity_score": 28.08
+      }
+    },
+    {
+      "name": "task_read_repository.go",
+      "path": "backend/src/tasks/repository/mysql/task_read_repository.go",
+      "folder": "backend/src/tasks/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 71,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 2401,
+        "todo_count": 0,
+        "complexity_score": 34.61
+      }
+    },
+    {
+      "name": "task_event_repository.go",
+      "path": "backend/src/tasks/repository/mysql/task_event_repository.go",
+      "folder": "backend/src/tasks/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1107,
+        "todo_count": 0,
+        "complexity_score": 29.94
+      }
+    },
+    {
+      "name": "decoder.go",
+      "path": "backend/src/tasks/decoder/decoder.go",
+      "folder": "backend/src/tasks/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 73,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 2073,
+        "todo_count": 0,
+        "complexity_score": 32.86
+      }
+    },
+    {
+      "name": "task_decoder.go",
+      "path": "backend/src/tasks/decoder/task_decoder.go",
+      "folder": "backend/src/tasks/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 189,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 4715,
+        "todo_count": 0,
+        "complexity_score": 51.67
+      }
+    },
+    {
+      "name": "request_validation.go",
+      "path": "backend/src/tasks/server/request_validation.go",
+      "folder": "backend/src/tasks/server",
+      "language": "go",
+      "metrics": {
+        "lines": 118,
+        "functions": 5,
+        "nesting_depth": 3,
+        "file_size": 3461,
+        "todo_count": 0,
+        "complexity_score": 41.54
+      }
+    },
+    {
+      "name": "task_subscriber.go",
+      "path": "backend/src/tasks/server/task_subscriber.go",
+      "folder": "backend/src/tasks/server",
+      "language": "go",
+      "metrics": {
+        "lines": 119,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 3453,
+        "todo_count": 0,
+        "complexity_score": 36.66
+      }
+    },
+    {
+      "name": "task_server.go",
+      "path": "backend/src/tasks/server/task_server.go",
+      "folder": "backend/src/tasks/server",
+      "language": "go",
+      "metrics": {
+        "lines": 629,
+        "functions": 15,
+        "nesting_depth": 4,
+        "file_size": 21929,
+        "todo_count": 0,
+        "complexity_score": 80.0
+      }
+    },
+    {
+      "name": "serializer.go",
+      "path": "backend/src/tasks/server/serializer.go",
+      "folder": "backend/src/tasks/server",
+      "language": "go",
+      "metrics": {
+        "lines": 24,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 700,
+        "todo_count": 0,
+        "complexity_score": 15.37
+      }
+    },
+    {
+      "name": "in_memory.go",
+      "path": "backend/src/tasks/storage/in_memory.go",
+      "folder": "backend/src/tasks/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 874,
+        "todo_count": 0,
+        "complexity_score": 18.08
+      }
+    },
+    {
+      "name": "structures.go",
+      "path": "backend/src/tasks/storage/structures.go",
+      "folder": "backend/src/tasks/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 70,
+        "functions": 3,
+        "nesting_depth": 1,
+        "file_size": 2603,
+        "todo_count": 0,
+        "complexity_score": 21.35
+      }
+    },
+    {
+      "name": "query.go",
+      "path": "backend/src/tasks/query/query.go",
+      "folder": "backend/src/tasks/query",
+      "language": "go",
+      "metrics": {
+        "lines": 55,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 1480,
+        "todo_count": 0,
+        "complexity_score": 13.36
+      }
+    },
+    {
+      "name": "task_event_query.go",
+      "path": "backend/src/tasks/query/sqlite/task_event_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 55,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1583,
+        "todo_count": 0,
+        "complexity_score": 31.79
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/tasks/query/sqlite/material_read_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 37,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1053,
+        "todo_count": 0,
+        "complexity_score": 24.01
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/tasks/query/sqlite/crop_read_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 833,
+        "todo_count": 0,
+        "complexity_score": 23.29
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/tasks/query/sqlite/reservoir_read_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 884,
+        "todo_count": 0,
+        "complexity_score": 23.34
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/tasks/query/sqlite/task_read_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 326,
+        "functions": 7,
+        "nesting_depth": 4,
+        "file_size": 9741,
+        "todo_count": 0,
+        "complexity_score": 66.41
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/tasks/query/sqlite/area_read_query.go",
+      "folder": "backend/src/tasks/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 810,
+        "todo_count": 0,
+        "complexity_score": 23.27
+      }
+    },
+    {
+      "name": "task_event_query.go",
+      "path": "backend/src/tasks/query/inmemory/task_event_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 865,
+        "todo_count": 0,
+        "complexity_score": 28.07
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/tasks/query/inmemory/crop_read_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 761,
+        "todo_count": 0,
+        "complexity_score": 27.72
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/tasks/query/inmemory/reservoir_read_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 850,
+        "todo_count": 0,
+        "complexity_score": 27.93
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/tasks/query/inmemory/task_read_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 218,
+        "functions": 7,
+        "nesting_depth": 13,
+        "file_size": 5605,
+        "todo_count": 0,
+        "complexity_score": 67.27
+      }
+    },
+    {
+      "name": "inventory_read_query.go",
+      "path": "backend/src/tasks/query/inmemory/inventory_read_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 40,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 1269,
+        "todo_count": 0,
+        "complexity_score": 34.6
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/tasks/query/inmemory/area_read_query.go",
+      "folder": "backend/src/tasks/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 752,
+        "todo_count": 0,
+        "complexity_score": 27.71
+      }
+    },
+    {
+      "name": "task_event_query.go",
+      "path": "backend/src/tasks/query/mysql/task_event_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 51,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1463,
+        "todo_count": 0,
+        "complexity_score": 31.17
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/tasks/query/mysql/material_read_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1072,
+        "todo_count": 0,
+        "complexity_score": 24.66
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/tasks/query/mysql/crop_read_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 835,
+        "todo_count": 0,
+        "complexity_score": 23.29
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/tasks/query/mysql/reservoir_read_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 886,
+        "todo_count": 0,
+        "complexity_score": 23.34
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/tasks/query/mysql/task_read_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 270,
+        "functions": 7,
+        "nesting_depth": 4,
+        "file_size": 7994,
+        "todo_count": 0,
+        "complexity_score": 64.66
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/tasks/query/mysql/area_read_query.go",
+      "folder": "backend/src/tasks/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 33,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 812,
+        "todo_count": 0,
+        "complexity_score": 23.27
+      }
+    },
+    {
+      "name": "task_events.go",
+      "path": "backend/src/tasks/domain/task_events.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 73,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 2313,
+        "todo_count": 0,
+        "complexity_score": 16.44
+      }
+    },
+    {
+      "name": "task.go",
+      "path": "backend/src/tasks/domain/task.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 303,
+        "functions": 18,
+        "nesting_depth": 4,
+        "file_size": 7464,
+        "todo_count": 0,
+        "complexity_score": 77.46
+      }
+    },
+    {
+      "name": "task_categories.go",
+      "path": "backend/src/tasks/domain/task_categories.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 40,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1274,
+        "todo_count": 0,
+        "complexity_score": 24.61
+      }
+    },
+    {
+      "name": "task_status_types.go",
+      "path": "backend/src/tasks/domain/task_status_types.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 26,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 635,
+        "todo_count": 0,
+        "complexity_score": 22.22
+      }
+    },
+    {
+      "name": "task_priority_types.go",
+      "path": "backend/src/tasks/domain/task_priority_types.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 24,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 558,
+        "todo_count": 0,
+        "complexity_score": 21.89
+      }
+    },
+    {
+      "name": "task_domain.go",
+      "path": "backend/src/tasks/domain/task_domain.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 119,
+        "functions": 12,
+        "nesting_depth": 3,
+        "file_size": 3105,
+        "todo_count": 0,
+        "complexity_score": 52.98
+      }
+    },
+    {
+      "name": "task_errors.go",
+      "path": "backend/src/tasks/domain/task_errors.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 81,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 2438,
+        "todo_count": 0,
+        "complexity_score": 24.23
+      }
+    },
+    {
+      "name": "task_test.go",
+      "path": "backend/src/tasks/domain/task_test.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 136,
+        "functions": 5,
+        "nesting_depth": 4,
+        "file_size": 5018,
+        "todo_count": 0,
+        "complexity_score": 50.35
+      }
+    },
+    {
+      "name": "task_service.go",
+      "path": "backend/src/tasks/domain/service/task_service.go",
+      "folder": "backend/src/tasks/domain/service",
+      "language": "go",
+      "metrics": {
+        "lines": 101,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 2779,
+        "todo_count": 0,
+        "complexity_score": 37.07
+      }
+    },
+    {
+      "name": "location_server.go",
+      "path": "backend/src/location/server/location_server.go",
+      "folder": "backend/src/location/server",
+      "language": "go",
+      "metrics": {
+        "lines": 35,
+        "functions": 3,
+        "nesting_depth": 3,
+        "file_size": 881,
+        "todo_count": 0,
+        "complexity_score": 25.26
+      }
+    },
+    {
+      "name": "location_errors.go",
+      "path": "backend/src/location/server/location_errors.go",
+      "folder": "backend/src/location/server",
+      "language": "go",
+      "metrics": {
+        "lines": 19,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 467,
+        "todo_count": 0,
+        "complexity_score": 14.51
+      }
+    },
+    {
+      "name": "repository.go",
+      "path": "backend/src/user/repository/repository.go",
+      "folder": "backend/src/user/repository",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 744,
+        "todo_count": 0,
+        "complexity_score": 16.04
+      }
+    },
+    {
+      "name": "user_auth_repository.go",
+      "path": "backend/src/user/repository/sqlite/user_auth_repository.go",
+      "folder": "backend/src/user/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 47,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1399,
+        "todo_count": 0,
+        "complexity_score": 30.61
+      }
+    },
+    {
+      "name": "user_read_repository.go",
+      "path": "backend/src/user/repository/sqlite/user_read_repository.go",
+      "folder": "backend/src/user/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 47,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1338,
+        "todo_count": 0,
+        "complexity_score": 30.55
+      }
+    },
+    {
+      "name": "user_event_repository.go",
+      "path": "backend/src/user/repository/sqlite/user_event_repository.go",
+      "folder": "backend/src/user/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1129,
+        "todo_count": 0,
+        "complexity_score": 29.84
+      }
+    },
+    {
+      "name": "user_auth_repository.go",
+      "path": "backend/src/user/repository/mysql/user_auth_repository.go",
+      "folder": "backend/src/user/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 46,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1326,
+        "todo_count": 0,
+        "complexity_score": 30.41
+      }
+    },
+    {
+      "name": "user_read_repository.go",
+      "path": "backend/src/user/repository/mysql/user_read_repository.go",
+      "folder": "backend/src/user/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 46,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1265,
+        "todo_count": 0,
+        "complexity_score": 30.35
+      }
+    },
+    {
+      "name": "user_event_repository.go",
+      "path": "backend/src/user/repository/mysql/user_event_repository.go",
+      "folder": "backend/src/user/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1111,
+        "todo_count": 0,
+        "complexity_score": 29.82
+      }
+    },
+    {
+      "name": "decoder.go",
+      "path": "backend/src/user/decoder/decoder.go",
+      "folder": "backend/src/user/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 67,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 1879,
+        "todo_count": 0,
+        "complexity_score": 31.92
+      }
+    },
+    {
+      "name": "user_decoder.go",
+      "path": "backend/src/user/decoder/user_decoder.go",
+      "folder": "backend/src/user/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 899,
+        "todo_count": 0,
+        "complexity_score": 22.82
+      }
+    },
+    {
+      "name": "user_subscriber.go",
+      "path": "backend/src/user/server/user_subscriber.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 758,
+        "todo_count": 0,
+        "complexity_score": 21.05
+      }
+    },
+    {
+      "name": "request_validation.go",
+      "path": "backend/src/user/server/request_validation.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 124,
+        "functions": 5,
+        "nesting_depth": 3,
+        "file_size": 3632,
+        "todo_count": 0,
+        "complexity_score": 42.47
+      }
+    },
+    {
+      "name": "auth_subscriber.go",
+      "path": "backend/src/user/server/auth_subscriber.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 22,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 558,
+        "todo_count": 0,
+        "complexity_score": 14.97
+      }
+    },
+    {
+      "name": "auth_server.go",
+      "path": "backend/src/user/server/auth_server.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 193,
+        "functions": 7,
+        "nesting_depth": 3,
+        "file_size": 7066,
+        "todo_count": 0,
+        "complexity_score": 57.86
+      }
+    },
+    {
+      "name": "serializer.go",
+      "path": "backend/src/user/server/serializer.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 13,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 380,
+        "todo_count": 0,
+        "complexity_score": 8.67
+      }
+    },
+    {
+      "name": "user_server.go",
+      "path": "backend/src/user/server/user_server.go",
+      "folder": "backend/src/user/server",
+      "language": "go",
+      "metrics": {
+        "lines": 125,
+        "functions": 5,
+        "nesting_depth": 3,
+        "file_size": 4887,
+        "todo_count": 0,
+        "complexity_score": 43.85
+      }
+    },
+    {
+      "name": "structures.go",
+      "path": "backend/src/user/storage/structures.go",
+      "folder": "backend/src/user/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 25,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 652,
+        "todo_count": 0,
+        "complexity_score": 8.78
+      }
+    },
+    {
+      "name": "query.go",
+      "path": "backend/src/user/query/query.go",
+      "folder": "backend/src/user/query",
+      "language": "go",
+      "metrics": {
+        "lines": 17,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 443,
+        "todo_count": 0,
+        "complexity_score": 7.57
+      }
+    },
+    {
+      "name": "user_read_query.go",
+      "path": "backend/src/user/query/sqlite/user_read_query.go",
+      "folder": "backend/src/user/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 154,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 4349,
+        "todo_count": 0,
+        "complexity_score": 45.27
+      }
+    },
+    {
+      "name": "user_auth_query.go",
+      "path": "backend/src/user/query/sqlite/user_auth_query.go",
+      "folder": "backend/src/user/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 65,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1776,
+        "todo_count": 0,
+        "complexity_score": 28.23
+      }
+    },
+    {
+      "name": "user_event_query.go",
+      "path": "backend/src/user/query/sqlite/user_event_query.go",
+      "folder": "backend/src/user/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 58,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1652,
+        "todo_count": 0,
+        "complexity_score": 32.24
+      }
+    },
+    {
+      "name": "user_read_query.go",
+      "path": "backend/src/user/query/mysql/user_read_query.go",
+      "folder": "backend/src/user/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 130,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 3627,
+        "todo_count": 0,
+        "complexity_score": 41.54
+      }
+    },
+    {
+      "name": "user_auth_query.go",
+      "path": "backend/src/user/query/mysql/user_auth_query.go",
+      "folder": "backend/src/user/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 57,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1542,
+        "todo_count": 0,
+        "complexity_score": 27.0
+      }
+    },
+    {
+      "name": "user_event_query.go",
+      "path": "backend/src/user/query/mysql/user_event_query.go",
+      "folder": "backend/src/user/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 54,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1532,
+        "todo_count": 0,
+        "complexity_score": 31.62
+      }
+    },
+    {
+      "name": "user.go",
+      "path": "backend/src/user/domain/user.go",
+      "folder": "backend/src/user/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 119,
+        "functions": 6,
+        "nesting_depth": 2,
+        "file_size": 3186,
+        "todo_count": 0,
+        "complexity_score": 38.06
+      }
+    },
+    {
+      "name": "user_test.go",
+      "path": "backend/src/user/domain/user_test.go",
+      "folder": "backend/src/user/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 54,
+        "functions": 3,
+        "nesting_depth": 2,
+        "file_size": 1700,
+        "todo_count": 0,
+        "complexity_score": 23.45
+      }
+    },
+    {
+      "name": "user_errors.go",
+      "path": "backend/src/user/domain/user_errors.go",
+      "folder": "backend/src/user/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 34,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 994,
+        "todo_count": 0,
+        "complexity_score": 16.91
+      }
+    },
+    {
+      "name": "user_events.go",
+      "path": "backend/src/user/domain/user_events.go",
+      "folder": "backend/src/user/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 17,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 298,
+        "todo_count": 0,
+        "complexity_score": 7.42
+      }
+    },
+    {
+      "name": "user_service.go",
+      "path": "backend/src/user/domain/service/user_service.go",
+      "folder": "backend/src/user/domain/service",
+      "language": "go",
+      "metrics": {
+        "lines": 24,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 710,
+        "todo_count": 0,
+        "complexity_score": 15.38
+      }
+    },
+    {
+      "name": "repository.go",
+      "path": "backend/src/growth/repository/repository.go",
+      "folder": "backend/src/growth/repository",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 780,
+        "todo_count": 0,
+        "complexity_score": 16.07
+      }
+    },
+    {
+      "name": "crop_event_repository.go",
+      "path": "backend/src/growth/repository/sqlite/crop_event_repository.go",
+      "folder": "backend/src/growth/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1123,
+        "todo_count": 0,
+        "complexity_score": 29.71
+      }
+    },
+    {
+      "name": "crop_read_repository.go",
+      "path": "backend/src/growth/repository/sqlite/crop_read_repository.go",
+      "folder": "backend/src/growth/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 277,
+        "functions": 2,
+        "nesting_depth": 7,
+        "file_size": 10020,
+        "todo_count": 0,
+        "complexity_score": 63.33
+      }
+    },
+    {
+      "name": "crop_activity_repository.go",
+      "path": "backend/src/growth/repository/sqlite/crop_activity_repository.go",
+      "folder": "backend/src/growth/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 60,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1708,
+        "todo_count": 0,
+        "complexity_score": 32.54
+      }
+    },
+    {
+      "name": "crop_event_repository.go",
+      "path": "backend/src/growth/repository/inmemory/crop_event_repository.go",
+      "folder": "backend/src/growth/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 869,
+        "todo_count": 0,
+        "complexity_score": 28.08
+      }
+    },
+    {
+      "name": "crop_read_repository.go",
+      "path": "backend/src/growth/repository/inmemory/crop_read_repository.go",
+      "folder": "backend/src/growth/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 23,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 664,
+        "todo_count": 0,
+        "complexity_score": 16.87
+      }
+    },
+    {
+      "name": "crop_activity_repository.go",
+      "path": "backend/src/growth/repository/inmemory/crop_activity_repository.go",
+      "folder": "backend/src/growth/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 23,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 744,
+        "todo_count": 0,
+        "complexity_score": 16.95
+      }
+    },
+    {
+      "name": "crop_event_repository.go",
+      "path": "backend/src/growth/repository/mysql/crop_event_repository.go",
+      "folder": "backend/src/growth/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1106,
+        "todo_count": 0,
+        "complexity_score": 29.69
+      }
+    },
+    {
+      "name": "crop_read_repository.go",
+      "path": "backend/src/growth/repository/mysql/crop_read_repository.go",
+      "folder": "backend/src/growth/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 239,
+        "functions": 2,
+        "nesting_depth": 7,
+        "file_size": 8485,
+        "todo_count": 0,
+        "complexity_score": 61.82
+      }
+    },
+    {
+      "name": "crop_activity_repository.go",
+      "path": "backend/src/growth/repository/mysql/crop_activity_repository.go",
+      "folder": "backend/src/growth/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 59,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1670,
+        "todo_count": 0,
+        "complexity_score": 32.38
+      }
+    },
+    {
+      "name": "decoder.go",
+      "path": "backend/src/growth/decoder/decoder.go",
+      "folder": "backend/src/growth/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 98,
+        "functions": 4,
+        "nesting_depth": 5,
+        "file_size": 2459,
+        "todo_count": 0,
+        "complexity_score": 46.38
+      }
+    },
+    {
+      "name": "crop_activity_decoder.go",
+      "path": "backend/src/growth/decoder/crop_activity_decoder.go",
+      "folder": "backend/src/growth/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 105,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 2356,
+        "todo_count": 0,
+        "complexity_score": 32.15
+      }
+    },
+    {
+      "name": "crop_decoder.go",
+      "path": "backend/src/growth/decoder/crop_decoder.go",
+      "folder": "backend/src/growth/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 440,
+        "functions": 5,
+        "nesting_depth": 5,
+        "file_size": 10655,
+        "todo_count": 0,
+        "complexity_score": 68.33
+      }
+    },
+    {
+      "name": "request_validation.go",
+      "path": "backend/src/growth/server/request_validation.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 118,
+        "functions": 5,
+        "nesting_depth": 3,
+        "file_size": 3462,
+        "todo_count": 0,
+        "complexity_score": 41.55
+      }
+    },
+    {
+      "name": "decoder.go",
+      "path": "backend/src/growth/server/decoder.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 92,
+        "functions": 4,
+        "nesting_depth": 5,
+        "file_size": 2278,
+        "todo_count": 0,
+        "complexity_score": 45.44
+      }
+    },
+    {
+      "name": "serializer.go",
+      "path": "backend/src/growth/server/serializer.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 400,
+        "functions": 17,
+        "nesting_depth": 3,
+        "file_size": 12176,
+        "todo_count": 0,
+        "complexity_score": 75.0
+      }
+    },
+    {
+      "name": "file.go",
+      "path": "backend/src/growth/server/file.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 47,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 1167,
+        "todo_count": 0,
+        "complexity_score": 20.38
+      }
+    },
+    {
+      "name": "growth_server.go",
+      "path": "backend/src/growth/server/growth_server.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 997,
+        "functions": 21,
+        "nesting_depth": 4,
+        "file_size": 34099,
+        "todo_count": 3,
+        "complexity_score": 95.0
+      }
+    },
+    {
+      "name": "growth_subscriber.go",
+      "path": "backend/src/growth/server/growth_subscriber.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 706,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 23258,
+        "todo_count": 1,
+        "complexity_score": 68.33
+      }
+    },
+    {
+      "name": "in_memory.go",
+      "path": "backend/src/growth/storage/in_memory.go",
+      "folder": "backend/src/growth/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 35,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 1021,
+        "todo_count": 0,
+        "complexity_score": 18.73
+      }
+    },
+    {
+      "name": "structures.go",
+      "path": "backend/src/growth/storage/structures.go",
+      "folder": "backend/src/growth/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 233,
+        "functions": 12,
+        "nesting_depth": 2,
+        "file_size": 7894,
+        "todo_count": 0,
+        "complexity_score": 62.89
+      }
+    },
+    {
+      "name": "query.go",
+      "path": "backend/src/growth/query/query.go",
+      "folder": "backend/src/growth/query",
+      "language": "go",
+      "metrics": {
+        "lines": 117,
+        "functions": 0,
+        "nesting_depth": 2,
+        "file_size": 3665,
+        "todo_count": 0,
+        "complexity_score": 28.29
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/growth/query/sqlite/farm_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1092,
+        "todo_count": 0,
+        "complexity_score": 24.8
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/growth/query/sqlite/material_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 81,
+        "functions": 3,
+        "nesting_depth": 3,
+        "file_size": 2486,
+        "todo_count": 0,
+        "complexity_score": 32.61
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/sqlite/crop_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 864,
+        "functions": 16,
+        "nesting_depth": 8,
+        "file_size": 26396,
+        "todo_count": 4,
+        "complexity_score": 100.0
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/growth/query/sqlite/task_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 84,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 2360,
+        "todo_count": 0,
+        "complexity_score": 36.19
+      }
+    },
+    {
+      "name": "crop_activity_query.go",
+      "path": "backend/src/growth/query/sqlite/crop_activity_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 137,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 3976,
+        "todo_count": 0,
+        "complexity_score": 46.1
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/growth/query/sqlite/area_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 63,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1703,
+        "todo_count": 0,
+        "complexity_score": 27.91
+      }
+    },
+    {
+      "name": "crop_event_query.go",
+      "path": "backend/src/growth/query/sqlite/crop_event_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 58,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1661,
+        "todo_count": 0,
+        "complexity_score": 32.24
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/growth/query/inmemory/farm_read_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 29,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 783,
+        "todo_count": 0,
+        "complexity_score": 27.74
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/inmemory/crop_read_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 293,
+        "functions": 10,
+        "nesting_depth": 8,
+        "file_size": 8494,
+        "todo_count": 0,
+        "complexity_score": 75.16
+      }
+    },
+    {
+      "name": "inventory_query.go",
+      "path": "backend/src/growth/query/inmemory/inventory_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 68,
+        "functions": 3,
+        "nesting_depth": 5,
+        "file_size": 2098,
+        "todo_count": 0,
+        "complexity_score": 40.6
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/growth/query/inmemory/task_read_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 2,
+        "nesting_depth": 6,
+        "file_size": 1254,
+        "todo_count": 0,
+        "complexity_score": 34.96
+      }
+    },
+    {
+      "name": "crop_activity_query.go",
+      "path": "backend/src/growth/query/inmemory/crop_activity_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 52,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 1419,
+        "todo_count": 0,
+        "complexity_score": 32.92
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/growth/query/inmemory/area_read_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 34,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 959,
+        "todo_count": 0,
+        "complexity_score": 28.54
+      }
+    },
+    {
+      "name": "crop_event_query.go",
+      "path": "backend/src/growth/query/inmemory/crop_event_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 872,
+        "todo_count": 0,
+        "complexity_score": 28.08
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/growth/query/mysql/farm_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1095,
+        "todo_count": 0,
+        "complexity_score": 24.8
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/growth/query/mysql/material_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 81,
+        "functions": 3,
+        "nesting_depth": 3,
+        "file_size": 2487,
+        "todo_count": 0,
+        "complexity_score": 32.61
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/mysql/crop_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 828,
+        "functions": 16,
+        "nesting_depth": 8,
+        "file_size": 25621,
+        "todo_count": 4,
+        "complexity_score": 100.0
+      }
+    },
+    {
+      "name": "task_read_query.go",
+      "path": "backend/src/growth/query/mysql/task_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 78,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 2200,
+        "todo_count": 0,
+        "complexity_score": 30.28
+      }
+    },
+    {
+      "name": "crop_activity_query.go",
+      "path": "backend/src/growth/query/mysql/crop_activity_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 129,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 3735,
+        "todo_count": 0,
+        "complexity_score": 44.86
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/growth/query/mysql/area_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 63,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1705,
+        "todo_count": 0,
+        "complexity_score": 27.91
+      }
+    },
+    {
+      "name": "crop_event_query.go",
+      "path": "backend/src/growth/query/mysql/crop_event_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 54,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1542,
+        "todo_count": 0,
+        "complexity_score": 31.63
+      }
+    },
+    {
+      "name": "crop_test.go",
+      "path": "backend/src/growth/domain/crop_test.go",
+      "folder": "backend/src/growth/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 231,
+        "functions": 8,
+        "nesting_depth": 3,
+        "file_size": 8936,
+        "todo_count": 0,
+        "complexity_score": 62.27
+      }
+    },
+    {
+      "name": "crop_events.go",
+      "path": "backend/src/growth/domain/crop_events.go",
+      "folder": "backend/src/growth/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 93,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 2344,
+        "todo_count": 0,
+        "complexity_score": 18.97
+      }
+    },
+    {
+      "name": "crop_errors.go",
+      "path": "backend/src/growth/domain/crop_errors.go",
+      "folder": "backend/src/growth/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 133,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 4763,
+        "todo_count": 0,
+        "complexity_score": 33.05
+      }
+    },
+    {
+      "name": "crop.go",
+      "path": "backend/src/growth/domain/crop.go",
+      "folder": "backend/src/growth/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 999,
+        "functions": 30,
+        "nesting_depth": 5,
+        "file_size": 27705,
+        "todo_count": 0,
+        "complexity_score": 85.0
+      }
+    },
+    {
+      "name": "crop_service.go",
+      "path": "backend/src/growth/domain/service/crop_service.go",
+      "folder": "backend/src/growth/domain/service",
+      "language": "go",
+      "metrics": {
+        "lines": 78,
+        "functions": 3,
+        "nesting_depth": 3,
+        "file_size": 2203,
+        "todo_count": 0,
+        "complexity_score": 31.95
+      }
+    },
+    {
+      "name": "repository.go",
+      "path": "backend/src/assets/repository/repository.go",
+      "folder": "backend/src/assets/repository",
+      "language": "go",
+      "metrics": {
+        "lines": 75,
+        "functions": 5,
+        "nesting_depth": 2,
+        "file_size": 1989,
+        "todo_count": 0,
+        "complexity_score": 29.7
+      }
+    },
+    {
+      "name": "reservoir_event_repository.go",
+      "path": "backend/src/assets/repository/sqlite/reservoir_event_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1169,
+        "todo_count": 0,
+        "complexity_score": 30.0
+      }
+    },
+    {
+      "name": "area_event_repository.go",
+      "path": "backend/src/assets/repository/sqlite/area_event_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1129,
+        "todo_count": 0,
+        "complexity_score": 29.71
+      }
+    },
+    {
+      "name": "area_read_repository.go",
+      "path": "backend/src/assets/repository/sqlite/area_read_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 67,
+        "functions": 2,
+        "nesting_depth": 6,
+        "file_size": 2689,
+        "todo_count": 0,
+        "complexity_score": 39.4
+      }
+    },
+    {
+      "name": "farm_read_repository.go",
+      "path": "backend/src/assets/repository/sqlite/farm_read_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 47,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1500,
+        "todo_count": 0,
+        "complexity_score": 30.71
+      }
+    },
+    {
+      "name": "reservoir_read_repository.go",
+      "path": "backend/src/assets/repository/sqlite/reservoir_read_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 71,
+        "functions": 2,
+        "nesting_depth": 6,
+        "file_size": 2229,
+        "todo_count": 0,
+        "complexity_score": 39.44
+      }
+    },
+    {
+      "name": "material_event_repository.go",
+      "path": "backend/src/assets/repository/sqlite/material_event_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 1651,
+        "todo_count": 0,
+        "complexity_score": 37.61
+      }
+    },
+    {
+      "name": "farm_event_repository.go",
+      "path": "backend/src/assets/repository/sqlite/farm_event_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1129,
+        "todo_count": 0,
+        "complexity_score": 29.71
+      }
+    },
+    {
+      "name": "material_read_repository.go",
+      "path": "backend/src/assets/repository/sqlite/material_read_repository.go",
+      "folder": "backend/src/assets/repository/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 84,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 2580,
+        "todo_count": 0,
+        "complexity_score": 41.41
+      }
+    },
+    {
+      "name": "reservoir_event_repository.go",
+      "path": "backend/src/assets/repository/inmemory/reservoir_event_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 914,
+        "todo_count": 0,
+        "complexity_score": 28.0
+      }
+    },
+    {
+      "name": "reservoir_event_repository_test.go",
+      "path": "backend/src/assets/repository/inmemory/reservoir_event_repository_test.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 46,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 1657,
+        "todo_count": 0,
+        "complexity_score": 20.74
+      }
+    },
+    {
+      "name": "farm_event_repository_test.go",
+      "path": "backend/src/assets/repository/inmemory/farm_event_repository_test.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 988,
+        "todo_count": 0,
+        "complexity_score": 16.4
+      }
+    },
+    {
+      "name": "area_event_repository.go",
+      "path": "backend/src/assets/repository/inmemory/area_event_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 849,
+        "todo_count": 0,
+        "complexity_score": 27.93
+      }
+    },
+    {
+      "name": "area_read_repository.go",
+      "path": "backend/src/assets/repository/inmemory/area_read_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 23,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 664,
+        "todo_count": 0,
+        "complexity_score": 16.87
+      }
+    },
+    {
+      "name": "farm_read_repository.go",
+      "path": "backend/src/assets/repository/inmemory/farm_read_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 22,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 644,
+        "todo_count": 0,
+        "complexity_score": 16.73
+      }
+    },
+    {
+      "name": "reservoir_read_repository.go",
+      "path": "backend/src/assets/repository/inmemory/reservoir_read_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 22,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 704,
+        "todo_count": 0,
+        "complexity_score": 16.79
+      }
+    },
+    {
+      "name": "material_event_repository.go",
+      "path": "backend/src/assets/repository/inmemory/material_event_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 901,
+        "todo_count": 0,
+        "complexity_score": 27.98
+      }
+    },
+    {
+      "name": "farm_event_repository.go",
+      "path": "backend/src/assets/repository/inmemory/farm_event_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 869,
+        "todo_count": 0,
+        "complexity_score": 28.08
+      }
+    },
+    {
+      "name": "material_read_repository.go",
+      "path": "backend/src/assets/repository/inmemory/material_read_repository.go",
+      "folder": "backend/src/assets/repository/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 23,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 712,
+        "todo_count": 0,
+        "complexity_score": 16.92
+      }
+    },
+    {
+      "name": "reservoir_event_repository.go",
+      "path": "backend/src/assets/repository/mysql/reservoir_event_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1151,
+        "todo_count": 0,
+        "complexity_score": 29.98
+      }
+    },
+    {
+      "name": "area_event_repository.go",
+      "path": "backend/src/assets/repository/mysql/area_event_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1111,
+        "todo_count": 0,
+        "complexity_score": 29.69
+      }
+    },
+    {
+      "name": "area_read_repository.go",
+      "path": "backend/src/assets/repository/mysql/area_read_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 68,
+        "functions": 2,
+        "nesting_depth": 6,
+        "file_size": 2702,
+        "todo_count": 0,
+        "complexity_score": 39.54
+      }
+    },
+    {
+      "name": "farm_read_repository.go",
+      "path": "backend/src/assets/repository/mysql/farm_read_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 46,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1469,
+        "todo_count": 0,
+        "complexity_score": 30.55
+      }
+    },
+    {
+      "name": "reservoir_read_repository.go",
+      "path": "backend/src/assets/repository/mysql/reservoir_read_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 70,
+        "functions": 2,
+        "nesting_depth": 6,
+        "file_size": 2217,
+        "todo_count": 0,
+        "complexity_score": 39.3
+      }
+    },
+    {
+      "name": "material_event_repository.go",
+      "path": "backend/src/assets/repository/mysql/material_event_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 1633,
+        "todo_count": 0,
+        "complexity_score": 37.59
+      }
+    },
+    {
+      "name": "farm_event_repository.go",
+      "path": "backend/src/assets/repository/mysql/farm_event_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1111,
+        "todo_count": 0,
+        "complexity_score": 29.69
+      }
+    },
+    {
+      "name": "material_read_repository.go",
+      "path": "backend/src/assets/repository/mysql/material_read_repository.go",
+      "folder": "backend/src/assets/repository/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 84,
+        "functions": 2,
+        "nesting_depth": 5,
+        "file_size": 2545,
+        "todo_count": 0,
+        "complexity_score": 41.38
+      }
+    },
+    {
+      "name": "decoder.go",
+      "path": "backend/src/assets/decoder/decoder.go",
+      "folder": "backend/src/assets/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 141,
+        "functions": 5,
+        "nesting_depth": 5,
+        "file_size": 4456,
+        "todo_count": 0,
+        "complexity_score": 55.41
+      }
+    },
+    {
+      "name": "farm_decoder.go",
+      "path": "backend/src/assets/decoder/farm_decoder.go",
+      "folder": "backend/src/assets/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 62,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 1348,
+        "todo_count": 0,
+        "complexity_score": 25.76
+      }
+    },
+    {
+      "name": "material_decoder.go",
+      "path": "backend/src/assets/decoder/material_decoder.go",
+      "folder": "backend/src/assets/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 84,
+        "functions": 1,
+        "nesting_depth": 3,
+        "file_size": 1915,
+        "todo_count": 0,
+        "complexity_score": 29.08
+      }
+    },
+    {
+      "name": "reservoir_decoder.go",
+      "path": "backend/src/assets/decoder/reservoir_decoder.go",
+      "folder": "backend/src/assets/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1062,
+        "todo_count": 0,
+        "complexity_score": 18.23
+      }
+    },
+    {
+      "name": "area_decoder.go",
+      "path": "backend/src/assets/decoder/area_decoder.go",
+      "folder": "backend/src/assets/decoder",
+      "language": "go",
+      "metrics": {
+        "lines": 51,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1207,
+        "todo_count": 0,
+        "complexity_score": 19.25
+      }
+    },
+    {
+      "name": "farm_subscriber.go",
+      "path": "backend/src/assets/server/farm_subscriber.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 438,
+        "functions": 4,
+        "nesting_depth": 5,
+        "file_size": 13565,
+        "todo_count": 0,
+        "complexity_score": 66.67
+      }
+    },
+    {
+      "name": "request_validation.go",
+      "path": "backend/src/assets/server/request_validation.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 128,
+        "functions": 5,
+        "nesting_depth": 3,
+        "file_size": 3795,
+        "todo_count": 0,
+        "complexity_score": 43.13
+      }
+    },
+    {
+      "name": "reservoir_request_validation.go",
+      "path": "backend/src/assets/server/reservoir_request_validation.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 43,
+        "functions": 3,
+        "nesting_depth": 2,
+        "file_size": 1328,
+        "todo_count": 0,
+        "complexity_score": 21.7
+      }
+    },
+    {
+      "name": "serializer.go",
+      "path": "backend/src/assets/server/serializer.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 605,
+        "functions": 23,
+        "nesting_depth": 5,
+        "file_size": 18943,
+        "todo_count": 0,
+        "complexity_score": 85.0
+      }
+    },
+    {
+      "name": "file.go",
+      "path": "backend/src/assets/server/file.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 50,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1250,
+        "todo_count": 0,
+        "complexity_score": 25.83
+      }
+    },
+    {
+      "name": "farm_server.go",
+      "path": "backend/src/assets/server/farm_server.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 1382,
+        "functions": 30,
+        "nesting_depth": 4,
+        "file_size": 48324,
+        "todo_count": 7,
+        "complexity_score": 95.0
+      }
+    },
+    {
+      "name": "area_request_validation.go",
+      "path": "backend/src/assets/server/area_request_validation.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 53,
+        "functions": 4,
+        "nesting_depth": 2,
+        "file_size": 1843,
+        "todo_count": 0,
+        "complexity_score": 25.13
+      }
+    },
+    {
+      "name": "in_memory.go",
+      "path": "backend/src/assets/storage/in_memory.go",
+      "folder": "backend/src/assets/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 103,
+        "functions": 8,
+        "nesting_depth": 2,
+        "file_size": 3349,
+        "todo_count": 0,
+        "complexity_score": 39.56
+      }
+    },
+    {
+      "name": "structures.go",
+      "path": "backend/src/assets/storage/structures.go",
+      "folder": "backend/src/assets/storage",
+      "language": "go",
+      "metrics": {
+        "lines": 159,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 5055,
+        "todo_count": 0,
+        "complexity_score": 29.93
+      }
+    },
+    {
+      "name": "query.go",
+      "path": "backend/src/assets/query/query.go",
+      "folder": "backend/src/assets/query",
+      "language": "go",
+      "metrics": {
+        "lines": 102,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 2730,
+        "todo_count": 0,
+        "complexity_score": 20.48
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/assets/query/sqlite/farm_read_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 121,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 3162,
+        "todo_count": 0,
+        "complexity_score": 43.29
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/assets/query/sqlite/material_read_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 312,
+        "functions": 4,
+        "nesting_depth": 5,
+        "file_size": 9810,
+        "todo_count": 0,
+        "complexity_score": 66.48
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/assets/query/sqlite/crop_read_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 380,
+        "functions": 5,
+        "nesting_depth": 7,
+        "file_size": 12322,
+        "todo_count": 1,
+        "complexity_score": 73.33
+      }
+    },
+    {
+      "name": "material_event_query.go",
+      "path": "backend/src/assets/query/sqlite/material_event_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1783,
+        "todo_count": 0,
+        "complexity_score": 32.74
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/assets/query/sqlite/reservoir_read_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 195,
+        "functions": 3,
+        "nesting_depth": 5,
+        "file_size": 5522,
+        "todo_count": 0,
+        "complexity_score": 59.9
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/assets/query/sqlite/area_read_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 515,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 14878,
+        "todo_count": 0,
+        "complexity_score": 70.0
+      }
+    },
+    {
+      "name": "reservoir_event_query.go",
+      "path": "backend/src/assets/query/sqlite/reservoir_event_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1806,
+        "todo_count": 0,
+        "complexity_score": 32.76
+      }
+    },
+    {
+      "name": "area_event_query.go",
+      "path": "backend/src/assets/query/sqlite/area_event_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1727,
+        "todo_count": 0,
+        "complexity_score": 32.69
+      }
+    },
+    {
+      "name": "farm_event_query.go",
+      "path": "backend/src/assets/query/sqlite/farm_event_query.go",
+      "folder": "backend/src/assets/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1727,
+        "todo_count": 0,
+        "complexity_score": 32.69
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/assets/query/inmemory/farm_read_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 42,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 1105,
+        "todo_count": 0,
+        "complexity_score": 31.36
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/assets/query/inmemory/material_read_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 53,
+        "functions": 4,
+        "nesting_depth": 4,
+        "file_size": 1532,
+        "todo_count": 0,
+        "complexity_score": 34.82
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/assets/query/inmemory/crop_read_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 97,
+        "functions": 3,
+        "nesting_depth": 8,
+        "file_size": 2687,
+        "todo_count": 0,
+        "complexity_score": 44.81
+      }
+    },
+    {
+      "name": "material_event_query.go",
+      "path": "backend/src/assets/query/inmemory/material_event_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 903,
+        "todo_count": 0,
+        "complexity_score": 28.11
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/assets/query/inmemory/reservoir_read_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 44,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 1262,
+        "todo_count": 0,
+        "complexity_score": 31.76
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/assets/query/inmemory/area_read_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 92,
+        "functions": 6,
+        "nesting_depth": 4,
+        "file_size": 2444,
+        "todo_count": 0,
+        "complexity_score": 43.94
+      }
+    },
+    {
+      "name": "reservoir_event_query.go",
+      "path": "backend/src/assets/query/inmemory/reservoir_event_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 913,
+        "todo_count": 0,
+        "complexity_score": 28.12
+      }
+    },
+    {
+      "name": "area_event_query.go",
+      "path": "backend/src/assets/query/inmemory/area_event_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 863,
+        "todo_count": 0,
+        "complexity_score": 28.07
+      }
+    },
+    {
+      "name": "farm_event_query.go",
+      "path": "backend/src/assets/query/inmemory/farm_event_query.go",
+      "folder": "backend/src/assets/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 31,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 863,
+        "todo_count": 0,
+        "complexity_score": 28.07
+      }
+    },
+    {
+      "name": "farm_read_query.go",
+      "path": "backend/src/assets/query/mysql/farm_read_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 113,
+        "functions": 3,
+        "nesting_depth": 4,
+        "file_size": 2919,
+        "todo_count": 0,
+        "complexity_score": 42.04
+      }
+    },
+    {
+      "name": "material_read_query.go",
+      "path": "backend/src/assets/query/mysql/material_read_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 304,
+        "functions": 4,
+        "nesting_depth": 5,
+        "file_size": 9578,
+        "todo_count": 0,
+        "complexity_score": 66.24
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/assets/query/mysql/crop_read_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 364,
+        "functions": 5,
+        "nesting_depth": 7,
+        "file_size": 11956,
+        "todo_count": 1,
+        "complexity_score": 73.33
+      }
+    },
+    {
+      "name": "material_event_query.go",
+      "path": "backend/src/assets/query/mysql/material_event_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 57,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1663,
+        "todo_count": 0,
+        "complexity_score": 32.12
+      }
+    },
+    {
+      "name": "reservoir_read_query.go",
+      "path": "backend/src/assets/query/mysql/reservoir_read_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 179,
+        "functions": 3,
+        "nesting_depth": 5,
+        "file_size": 5021,
+        "todo_count": 0,
+        "complexity_score": 57.4
+      }
+    },
+    {
+      "name": "area_read_query.go",
+      "path": "backend/src/assets/query/mysql/area_read_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 483,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 13880,
+        "todo_count": 0,
+        "complexity_score": 70.0
+      }
+    },
+    {
+      "name": "reservoir_event_query.go",
+      "path": "backend/src/assets/query/mysql/reservoir_event_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 57,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1686,
+        "todo_count": 0,
+        "complexity_score": 32.14
+      }
+    },
+    {
+      "name": "area_event_query.go",
+      "path": "backend/src/assets/query/mysql/area_event_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 57,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1607,
+        "todo_count": 0,
+        "complexity_score": 32.07
+      }
+    },
+    {
+      "name": "farm_event_query.go",
+      "path": "backend/src/assets/query/mysql/farm_event_query.go",
+      "folder": "backend/src/assets/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 57,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1607,
+        "todo_count": 0,
+        "complexity_score": 32.07
+      }
+    },
+    {
+      "name": "inventory_errors.go",
+      "path": "backend/src/assets/domain/inventory_errors.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 22,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 586,
+        "todo_count": 0,
+        "complexity_score": 15.0
+      }
+    },
+    {
+      "name": "area_events.go",
+      "path": "backend/src/assets/domain/area_events.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 53,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 973,
+        "todo_count": 0,
+        "complexity_score": 12.6
+      }
+    },
+    {
+      "name": "material.go",
+      "path": "backend/src/assets/domain/material.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 292,
+        "functions": 17,
+        "nesting_depth": 3,
+        "file_size": 7859,
+        "todo_count": 0,
+        "complexity_score": 72.86
+      }
+    },
+    {
+      "name": "farm_types_test.go",
+      "path": "backend/src/assets/domain/farm_types_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 34,
+        "functions": 3,
+        "nesting_depth": 2,
+        "file_size": 1031,
+        "todo_count": 0,
+        "complexity_score": 20.28
+      }
+    },
+    {
+      "name": "farm_validator.go",
+      "path": "backend/src/assets/domain/farm_validator.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 54,
+        "functions": 5,
+        "nesting_depth": 2,
+        "file_size": 1422,
+        "todo_count": 0,
+        "complexity_score": 26.51
+      }
+    },
+    {
+      "name": "farm_validator_test.go",
+      "path": "backend/src/assets/domain/farm_validator_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 105,
+        "functions": 5,
+        "nesting_depth": 4,
+        "file_size": 2828,
+        "todo_count": 0,
+        "complexity_score": 44.29
+      }
+    },
+    {
+      "name": "material_errors.go",
+      "path": "backend/src/assets/domain/material_errors.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 16,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 357,
+        "todo_count": 0,
+        "complexity_score": 14.02
+      }
+    },
+    {
+      "name": "reservoir_errors.go",
+      "path": "backend/src/assets/domain/reservoir_errors.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 45,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1628,
+        "todo_count": 0,
+        "complexity_score": 18.92
+      }
+    },
+    {
+      "name": "farm_errors.go",
+      "path": "backend/src/assets/domain/farm_errors.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 52,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1627,
+        "todo_count": 0,
+        "complexity_score": 19.79
+      }
+    },
+    {
+      "name": "material_test.go",
+      "path": "backend/src/assets/domain/material_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 83,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 3440,
+        "todo_count": 0,
+        "complexity_score": 20.48
+      }
+    },
+    {
+      "name": "farm.go",
+      "path": "backend/src/assets/domain/farm.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 147,
+        "functions": 7,
+        "nesting_depth": 2,
+        "file_size": 3381,
+        "todo_count": 0,
+        "complexity_score": 43.42
+      }
+    },
+    {
+      "name": "reservoir_test.go",
+      "path": "backend/src/assets/domain/reservoir_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 168,
+        "functions": 9,
+        "nesting_depth": 3,
+        "file_size": 5776,
+        "todo_count": 0,
+        "complexity_score": 56.78
+      }
+    },
+    {
+      "name": "farm_test.go",
+      "path": "backend/src/assets/domain/farm_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 83,
+        "functions": 4,
+        "nesting_depth": 3,
+        "file_size": 2638,
+        "todo_count": 0,
+        "complexity_score": 34.68
+      }
+    },
+    {
+      "name": "area_errors.go",
+      "path": "backend/src/assets/domain/area_errors.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 61,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1919,
+        "todo_count": 0,
+        "complexity_score": 21.21
+      }
+    },
+    {
+      "name": "material_types.go",
+      "path": "backend/src/assets/domain/material_types.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 160,
+        "functions": 18,
+        "nesting_depth": 3,
+        "file_size": 4725,
+        "todo_count": 0,
+        "complexity_score": 64.72
+      }
+    },
+    {
+      "name": "area_test.go",
+      "path": "backend/src/assets/domain/area_test.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 209,
+        "functions": 8,
+        "nesting_depth": 3,
+        "file_size": 6126,
+        "todo_count": 0,
+        "complexity_score": 59.46
+      }
+    },
+    {
+      "name": "material_events.go",
+      "path": "backend/src/assets/domain/material_events.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 45,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 985,
+        "todo_count": 0,
+        "complexity_score": 11.61
+      }
+    },
+    {
+      "name": "reservoir_events.go",
+      "path": "backend/src/assets/domain/reservoir_events.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 30,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 602,
+        "todo_count": 0,
+        "complexity_score": 9.35
+      }
+    },
+    {
+      "name": "area.go",
+      "path": "backend/src/assets/domain/area.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 366,
+        "functions": 20,
+        "nesting_depth": 3,
+        "file_size": 8721,
+        "todo_count": 1,
+        "complexity_score": 78.72
+      }
+    },
+    {
+      "name": "farm_types.go",
+      "path": "backend/src/assets/domain/farm_types.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 34,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 1006,
+        "todo_count": 0,
+        "complexity_score": 23.59
+      }
+    },
+    {
+      "name": "reservoir.go",
+      "path": "backend/src/assets/domain/reservoir.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 222,
+        "functions": 13,
+        "nesting_depth": 3,
+        "file_size": 5462,
+        "todo_count": 0,
+        "complexity_score": 67.13
+      }
+    },
+    {
+      "name": "farm_events.go",
+      "path": "backend/src/assets/domain/farm_events.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 34,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 593,
+        "todo_count": 0,
+        "complexity_score": 9.84
+      }
+    },
+    {
+      "name": "area_service.go",
+      "path": "backend/src/assets/domain/service/area_service.go",
+      "folder": "backend/src/assets/domain/service",
+      "language": "go",
+      "metrics": {
+        "lines": 58,
+        "functions": 3,
+        "nesting_depth": 2,
+        "file_size": 1975,
+        "todo_count": 0,
+        "complexity_score": 24.23
+      }
+    },
+    {
+      "name": "reservoir_service.go",
+      "path": "backend/src/assets/domain/service/reservoir_service.go",
+      "folder": "backend/src/assets/domain/service",
+      "language": "go",
+      "metrics": {
+        "lines": 27,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 930,
+        "todo_count": 0,
+        "complexity_score": 15.97
+      }
+    },
+    {
+      "name": "string.go",
+      "path": "backend/src/helper/validationhelper/string.go",
+      "folder": "backend/src/helper/validationhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 40,
+        "functions": 5,
+        "nesting_depth": 2,
+        "file_size": 1356,
+        "todo_count": 0,
+        "complexity_score": 24.69
+      }
+    },
+    {
+      "name": "pagination.go",
+      "path": "backend/src/helper/paginationhelper/pagination.go",
+      "folder": "backend/src/helper/paginationhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 46,
+        "functions": 2,
+        "nesting_depth": 3,
+        "file_size": 880,
+        "todo_count": 0,
+        "complexity_score": 24.96
+      }
+    },
+    {
+      "name": "string.go",
+      "path": "backend/src/helper/stringhelper/string.go",
+      "folder": "backend/src/helper/stringhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 8,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 140,
+        "todo_count": 0,
+        "complexity_score": 7.81
+      }
+    },
+    {
+      "name": "struct.go",
+      "path": "backend/src/helper/structhelper/struct.go",
+      "folder": "backend/src/helper/structhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 10,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 208,
+        "todo_count": 0,
+        "complexity_score": 8.12
+      }
+    },
+    {
+      "name": "math_test.go",
+      "path": "backend/src/helper/mathhelper/math_test.go",
+      "folder": "backend/src/helper/mathhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 20,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 606,
+        "todo_count": 0,
+        "complexity_score": 9.77
+      }
+    },
+    {
+      "name": "math.go",
+      "path": "backend/src/helper/mathhelper/math.go",
+      "folder": "backend/src/helper/mathhelper",
+      "language": "go",
+      "metrics": {
+        "lines": 10,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 300,
+        "todo_count": 0,
+        "complexity_score": 13.22
+      }
+    },
+    {
+      "name": "image.go",
+      "path": "backend/src/helper/imagehelper/image.go",
+      "folder": "backend/src/helper/imagehelper",
+      "language": "go",
+      "metrics": {
+        "lines": 17,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 332,
+        "todo_count": 0,
+        "complexity_score": 14.12
+      }
+    },
+    {
+      "name": "next-env.d.ts",
+      "path": "frontend/next-env.d.ts",
+      "folder": "frontend",
+      "language": "ts",
+      "metrics": {
+        "lines": 4,
+        "functions": 0,
+        "nesting_depth": 0,
+        "file_size": 201,
+        "todo_count": 0,
+        "complexity_score": 0.7
+      }
+    },
+    {
+      "name": "hello.ts",
+      "path": "frontend/pages/api/hello.ts",
+      "folder": "frontend/pages/api",
+      "language": "ts",
+      "metrics": {
+        "lines": 11,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 314,
+        "todo_count": 0,
+        "complexity_score": 8.36
+      }
+    },
+    {
+      "name": "iNavData.tsx",
+      "path": "frontend/types/iNavData.tsx",
+      "folder": "frontend/types",
+      "language": "ts",
+      "metrics": {
+        "lines": 6,
+        "functions": 0,
+        "nesting_depth": 1,
+        "file_size": 103,
+        "todo_count": 0,
+        "complexity_score": 5.85
+      }
+    },
+    {
+      "name": "Footer.tsx",
+      "path": "frontend/components/Footer.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 9,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 243,
+        "todo_count": 0,
+        "complexity_score": 8.03
+      }
+    },
+    {
+      "name": "Panel.tsx",
+      "path": "frontend/components/Panel.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 34,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 643,
+        "todo_count": 0,
+        "complexity_score": 11.56
+      }
+    },
+    {
+      "name": "Layout.tsx",
+      "path": "frontend/components/Layout.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 62,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 2195,
+        "todo_count": 0,
+        "complexity_score": 33.28
+      }
+    },
+    {
+      "name": "Sidebar.tsx",
+      "path": "frontend/components/Sidebar.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 36,
+        "functions": 2,
+        "nesting_depth": 4,
+        "file_size": 1254,
+        "todo_count": 0,
+        "complexity_score": 29.09
+      }
+    },
+    {
+      "name": "TableTaskItem.tsx",
+      "path": "frontend/components/TableTaskItem.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 50,
+        "functions": 2,
+        "nesting_depth": 1,
+        "file_size": 1331,
+        "todo_count": 0,
+        "complexity_score": 15.91
+      }
+    },
+    {
+      "name": "ButtonIcon.tsx",
+      "path": "frontend/components/ButtonIcon.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 36,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 731,
+        "todo_count": 0,
+        "complexity_score": 11.9
+      }
+    },
+    {
+      "name": "PanelArea.tsx",
+      "path": "frontend/components/PanelArea.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 67,
+        "functions": 1,
+        "nesting_depth": 2,
+        "file_size": 1550,
+        "todo_count": 0,
+        "complexity_score": 21.59
+      }
+    },
+    {
+      "name": "ModalContainer.tsx",
+      "path": "frontend/components/ModalContainer.tsx",
+      "folder": "frontend/components",
+      "language": "ts",
+      "metrics": {
+        "lines": 43,
+        "functions": 1,
+        "nesting_depth": 1,
+        "file_size": 1131,
+        "todo_count": 0,
+        "complexity_score": 13.17
+      }
+    },
+    {
+      "name": "useModal.tsx",
+      "path": "frontend/hooks/useModal.tsx",
+      "folder": "frontend/hooks",
+      "language": "ts",
+      "metrics": {
+        "lines": 15,
+        "functions": 8,
+        "nesting_depth": 2,
+        "file_size": 398,
+        "todo_count": 0,
+        "complexity_score": 25.61
+      }
+    },
+    {
+      "name": "index.tsx",
+      "path": "frontend/data/index.tsx",
+      "folder": "frontend/data",
+      "language": "ts",
+      "metrics": {
+        "lines": 225,
+        "functions": 0,
+        "nesting_depth": 2,
+        "file_size": 5794,
+        "todo_count": 0,
+        "complexity_score": 40.79
+      }
+    },
+    {
+      "name": "index.tsx",
+      "path": "frontend/pages/index.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 107,
+        "functions": 3,
+        "nesting_depth": 6,
+        "file_size": 3260,
+        "todo_count": 0,
+        "complexity_score": 46.63
+      }
+    },
+    {
+      "name": "account.tsx",
+      "path": "frontend/pages/account.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 85,
+        "functions": 6,
+        "nesting_depth": 3,
+        "file_size": 2934,
+        "todo_count": 0,
+        "complexity_score": 38.56
+      }
+    },
+    {
+      "name": "reservoirs.tsx",
+      "path": "frontend/pages/reservoirs.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 120,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 3887,
+        "todo_count": 0,
+        "complexity_score": 53.89
+      }
+    },
+    {
+      "name": "areas.tsx",
+      "path": "frontend/pages/areas.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 162,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 5594,
+        "todo_count": 0,
+        "complexity_score": 60.84
+      }
+    },
+    {
+      "name": "tasks.tsx",
+      "path": "frontend/pages/tasks.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 280,
+        "functions": 8,
+        "nesting_depth": 5,
+        "file_size": 9382,
+        "todo_count": 0,
+        "complexity_score": 72.72
+      }
+    },
+    {
+      "name": "crops.tsx",
+      "path": "frontend/pages/crops.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 207,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 7413,
+        "todo_count": 0,
+        "complexity_score": 67.41
+      }
+    },
+    {
+      "name": "materials.tsx",
+      "path": "frontend/pages/materials.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 231,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 7980,
+        "todo_count": 0,
+        "complexity_score": 67.98
+      }
+    },
+    {
+      "name": "_app.tsx",
+      "path": "frontend/pages/_app.tsx",
+      "folder": "frontend/pages",
+      "language": "ts",
+      "metrics": {
+        "lines": 14,
+        "functions": 2,
+        "nesting_depth": 2,
+        "file_size": 354,
+        "todo_count": 0,
+        "complexity_score": 15.44
+      }
+    },
+    {
+      "name": "register.tsx",
+      "path": "frontend/pages/auth/register.tsx",
+      "folder": "frontend/pages/auth",
+      "language": "ts",
+      "metrics": {
+        "lines": 76,
+        "functions": 6,
+        "nesting_depth": 3,
+        "file_size": 2814,
+        "todo_count": 0,
+        "complexity_score": 37.31
+      }
+    },
+    {
+      "name": "signin.tsx",
+      "path": "frontend/pages/auth/signin.tsx",
+      "folder": "frontend/pages/auth",
+      "language": "ts",
+      "metrics": {
+        "lines": 77,
+        "functions": 6,
+        "nesting_depth": 3,
+        "file_size": 2826,
+        "todo_count": 0,
+        "complexity_score": 37.45
+      }
+    },
+    {
+      "name": "[id].tsx",
+      "path": "frontend/pages/areas/[id].tsx",
+      "folder": "frontend/pages/areas",
+      "language": "ts",
+      "metrics": {
+        "lines": 285,
+        "functions": 6,
+        "nesting_depth": 6,
+        "file_size": 9477,
+        "todo_count": 0,
+        "complexity_score": 69.48
+      }
+    },
+    {
+      "name": "[id].tsx",
+      "path": "frontend/pages/reservoirs/[id].tsx",
+      "folder": "frontend/pages/reservoirs",
+      "language": "ts",
+      "metrics": {
+        "lines": 243,
+        "functions": 6,
+        "nesting_depth": 6,
+        "file_size": 7828,
+        "todo_count": 0,
+        "complexity_score": 67.83
+      }
+    },
+    {
+      "name": "[id].tsx",
+      "path": "frontend/pages/crops/[id].tsx",
+      "folder": "frontend/pages/crops",
+      "language": "ts",
+      "metrics": {
+        "lines": 512,
+        "functions": 6,
+        "nesting_depth": 5,
+        "file_size": 18302,
+        "todo_count": 0,
+        "complexity_score": 70.0
+      }
+    }
+  ],
+  "folders": {
+    "backend": {
+      "name": "backend",
+      "file_count": 1,
+      "total_complexity": 0.33,
+      "avg_complexity": 0.33,
+      "files": [
+        "tania.go"
+      ]
+    },
+    "backend/cmd/taniad": {
+      "name": "backend/cmd/taniad",
+      "file_count": 1,
+      "total_complexity": 73.33,
+      "avg_complexity": 73.33,
+      "files": [
+        "main.go"
+      ]
+    },
+    "backend/config": {
+      "name": "backend/config",
+      "file_count": 1,
+      "total_complexity": 31.91,
+      "avg_complexity": 31.91,
+      "files": [
+        "config.go"
+      ]
+    },
+    "backend/src/eventbus": {
+      "name": "backend/src/eventbus",
+      "file_count": 1,
+      "total_complexity": 13.07,
+      "avg_complexity": 13.07,
+      "files": [
+        "eventbus.go"
+      ]
+    },
+    "backend/src/tasks/repository": {
+      "name": "backend/src/tasks/repository",
+      "file_count": 1,
+      "total_complexity": 16.53,
+      "avg_complexity": 16.53,
+      "files": [
+        "repository.go"
+      ]
+    },
+    "backend/src/tasks/repository/sqlite": {
+      "name": "backend/src/tasks/repository/sqlite",
+      "file_count": 2,
+      "total_complexity": 66.31,
+      "avg_complexity": 33.16,
+      "files": [
+        "task_read_repository.go",
+        "task_event_repository.go"
+      ]
+    },
+    "backend/src/tasks/repository/inmemory": {
+      "name": "backend/src/tasks/repository/inmemory",
+      "file_count": 2,
+      "total_complexity": 44.95,
+      "avg_complexity": 22.48,
+      "files": [
+        "task_read_repository.go",
+        "task_event_repository.go"
+      ]
+    },
+    "backend/src/tasks/repository/mysql": {
+      "name": "backend/src/tasks/repository/mysql",
+      "file_count": 2,
+      "total_complexity": 64.55,
+      "avg_complexity": 32.27,
+      "files": [
+        "task_read_repository.go",
+        "task_event_repository.go"
+      ]
+    },
+    "backend/src/tasks/decoder": {
+      "name": "backend/src/tasks/decoder",
+      "file_count": 2,
+      "total_complexity": 84.53,
+      "avg_complexity": 42.27,
+      "files": [
+        "decoder.go",
+        "task_decoder.go"
+      ]
+    },
+    "backend/src/tasks/server": {
+      "name": "backend/src/tasks/server",
+      "file_count": 4,
+      "total_complexity": 173.57,
+      "avg_complexity": 43.39,
+      "files": [
+        "request_validation.go",
+        "task_subscriber.go",
+        "task_server.go",
+        "serializer.go"
+      ]
+    },
+    "backend/src/tasks/storage": {
+      "name": "backend/src/tasks/storage",
+      "file_count": 2,
+      "total_complexity": 39.43,
+      "avg_complexity": 19.71,
+      "files": [
+        "in_memory.go",
+        "structures.go"
+      ]
+    },
+    "backend/src/tasks/query": {
+      "name": "backend/src/tasks/query",
+      "file_count": 1,
+      "total_complexity": 13.36,
+      "avg_complexity": 13.36,
+      "files": [
+        "query.go"
+      ]
+    },
+    "backend/src/tasks/query/sqlite": {
+      "name": "backend/src/tasks/query/sqlite",
+      "file_count": 6,
+      "total_complexity": 192.11,
+      "avg_complexity": 32.02,
+      "files": [
+        "task_event_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "reservoir_read_query.go",
+        "task_read_query.go",
+        "area_read_query.go"
+      ]
+    },
+    "backend/src/tasks/query/inmemory": {
+      "name": "backend/src/tasks/query/inmemory",
+      "file_count": 6,
+      "total_complexity": 213.3,
+      "avg_complexity": 35.55,
+      "files": [
+        "task_event_query.go",
+        "crop_read_query.go",
+        "reservoir_read_query.go",
+        "task_read_query.go",
+        "inventory_read_query.go",
+        "area_read_query.go"
+      ]
+    },
+    "backend/src/tasks/query/mysql": {
+      "name": "backend/src/tasks/query/mysql",
+      "file_count": 6,
+      "total_complexity": 190.39000000000001,
+      "avg_complexity": 31.73,
+      "files": [
+        "task_event_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "reservoir_read_query.go",
+        "task_read_query.go",
+        "area_read_query.go"
+      ]
+    },
+    "backend/src/tasks/domain": {
+      "name": "backend/src/tasks/domain",
+      "file_count": 8,
+      "total_complexity": 290.18,
+      "avg_complexity": 36.27,
+      "files": [
+        "task_events.go",
+        "task.go",
+        "task_categories.go",
+        "task_status_types.go",
+        "task_priority_types.go",
+        "task_domain.go",
+        "task_errors.go",
+        "task_test.go"
+      ]
+    },
+    "backend/src/tasks/domain/service": {
+      "name": "backend/src/tasks/domain/service",
+      "file_count": 1,
+      "total_complexity": 37.07,
+      "avg_complexity": 37.07,
+      "files": [
+        "task_service.go"
+      ]
+    },
+    "backend/src/location/server": {
+      "name": "backend/src/location/server",
+      "file_count": 2,
+      "total_complexity": 39.77,
+      "avg_complexity": 19.89,
+      "files": [
+        "location_server.go",
+        "location_errors.go"
+      ]
+    },
+    "backend/src/user/repository": {
+      "name": "backend/src/user/repository",
+      "file_count": 1,
+      "total_complexity": 16.04,
+      "avg_complexity": 16.04,
+      "files": [
+        "repository.go"
+      ]
+    },
+    "backend/src/user/repository/sqlite": {
+      "name": "backend/src/user/repository/sqlite",
+      "file_count": 3,
+      "total_complexity": 91.0,
+      "avg_complexity": 30.33,
+      "files": [
+        "user_auth_repository.go",
+        "user_read_repository.go",
+        "user_event_repository.go"
+      ]
+    },
+    "backend/src/user/repository/mysql": {
+      "name": "backend/src/user/repository/mysql",
+      "file_count": 3,
+      "total_complexity": 90.58000000000001,
+      "avg_complexity": 30.19,
+      "files": [
+        "user_auth_repository.go",
+        "user_read_repository.go",
+        "user_event_repository.go"
+      ]
+    },
+    "backend/src/user/decoder": {
+      "name": "backend/src/user/decoder",
+      "file_count": 2,
+      "total_complexity": 54.74,
+      "avg_complexity": 27.37,
+      "files": [
+        "decoder.go",
+        "user_decoder.go"
+      ]
+    },
+    "backend/src/user/server": {
+      "name": "backend/src/user/server",
+      "file_count": 6,
+      "total_complexity": 188.86999999999998,
+      "avg_complexity": 31.48,
+      "files": [
+        "user_subscriber.go",
+        "request_validation.go",
+        "auth_subscriber.go",
+        "auth_server.go",
+        "serializer.go",
+        "user_server.go"
+      ]
+    },
+    "backend/src/user/storage": {
+      "name": "backend/src/user/storage",
+      "file_count": 1,
+      "total_complexity": 8.78,
+      "avg_complexity": 8.78,
+      "files": [
+        "structures.go"
+      ]
+    },
+    "backend/src/user/query": {
+      "name": "backend/src/user/query",
+      "file_count": 1,
+      "total_complexity": 7.57,
+      "avg_complexity": 7.57,
+      "files": [
+        "query.go"
+      ]
+    },
+    "backend/src/user/query/sqlite": {
+      "name": "backend/src/user/query/sqlite",
+      "file_count": 3,
+      "total_complexity": 105.74000000000001,
+      "avg_complexity": 35.25,
+      "files": [
+        "user_read_query.go",
+        "user_auth_query.go",
+        "user_event_query.go"
+      ]
+    },
+    "backend/src/user/query/mysql": {
+      "name": "backend/src/user/query/mysql",
+      "file_count": 3,
+      "total_complexity": 100.16,
+      "avg_complexity": 33.39,
+      "files": [
+        "user_read_query.go",
+        "user_auth_query.go",
+        "user_event_query.go"
+      ]
+    },
+    "backend/src/user/domain": {
+      "name": "backend/src/user/domain",
+      "file_count": 4,
+      "total_complexity": 85.84,
+      "avg_complexity": 21.46,
+      "files": [
+        "user.go",
+        "user_test.go",
+        "user_errors.go",
+        "user_events.go"
+      ]
+    },
+    "backend/src/user/domain/service": {
+      "name": "backend/src/user/domain/service",
+      "file_count": 1,
+      "total_complexity": 15.38,
+      "avg_complexity": 15.38,
+      "files": [
+        "user_service.go"
+      ]
+    },
+    "backend/src/growth/repository": {
+      "name": "backend/src/growth/repository",
+      "file_count": 1,
+      "total_complexity": 16.07,
+      "avg_complexity": 16.07,
+      "files": [
+        "repository.go"
+      ]
+    },
+    "backend/src/growth/repository/sqlite": {
+      "name": "backend/src/growth/repository/sqlite",
+      "file_count": 3,
+      "total_complexity": 125.57999999999998,
+      "avg_complexity": 41.86,
+      "files": [
+        "crop_event_repository.go",
+        "crop_read_repository.go",
+        "crop_activity_repository.go"
+      ]
+    },
+    "backend/src/growth/repository/inmemory": {
+      "name": "backend/src/growth/repository/inmemory",
+      "file_count": 3,
+      "total_complexity": 61.900000000000006,
+      "avg_complexity": 20.63,
+      "files": [
+        "crop_event_repository.go",
+        "crop_read_repository.go",
+        "crop_activity_repository.go"
+      ]
+    },
+    "backend/src/growth/repository/mysql": {
+      "name": "backend/src/growth/repository/mysql",
+      "file_count": 3,
+      "total_complexity": 123.89000000000001,
+      "avg_complexity": 41.3,
+      "files": [
+        "crop_event_repository.go",
+        "crop_read_repository.go",
+        "crop_activity_repository.go"
+      ]
+    },
+    "backend/src/growth/decoder": {
+      "name": "backend/src/growth/decoder",
+      "file_count": 3,
+      "total_complexity": 146.86,
+      "avg_complexity": 48.95,
+      "files": [
+        "decoder.go",
+        "crop_activity_decoder.go",
+        "crop_decoder.go"
+      ]
+    },
+    "backend/src/growth/server": {
+      "name": "backend/src/growth/server",
+      "file_count": 6,
+      "total_complexity": 345.7,
+      "avg_complexity": 57.62,
+      "files": [
+        "request_validation.go",
+        "decoder.go",
+        "serializer.go",
+        "file.go",
+        "growth_server.go",
+        "growth_subscriber.go"
+      ]
+    },
+    "backend/src/growth/storage": {
+      "name": "backend/src/growth/storage",
+      "file_count": 2,
+      "total_complexity": 81.62,
+      "avg_complexity": 40.81,
+      "files": [
+        "in_memory.go",
+        "structures.go"
+      ]
+    },
+    "backend/src/growth/query": {
+      "name": "backend/src/growth/query",
+      "file_count": 1,
+      "total_complexity": 28.29,
+      "avg_complexity": 28.29,
+      "files": [
+        "query.go"
+      ]
+    },
+    "backend/src/growth/query/sqlite": {
+      "name": "backend/src/growth/query/sqlite",
+      "file_count": 7,
+      "total_complexity": 299.85,
+      "avg_complexity": 42.84,
+      "files": [
+        "farm_read_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "task_read_query.go",
+        "crop_activity_query.go",
+        "area_read_query.go",
+        "crop_event_query.go"
+      ]
+    },
+    "backend/src/growth/query/inmemory": {
+      "name": "backend/src/growth/query/inmemory",
+      "file_count": 7,
+      "total_complexity": 268.0,
+      "avg_complexity": 38.29,
+      "files": [
+        "farm_read_query.go",
+        "crop_read_query.go",
+        "inventory_query.go",
+        "task_read_query.go",
+        "crop_activity_query.go",
+        "area_read_query.go",
+        "crop_event_query.go"
+      ]
+    },
+    "backend/src/growth/query/mysql": {
+      "name": "backend/src/growth/query/mysql",
+      "file_count": 7,
+      "total_complexity": 292.09000000000003,
+      "avg_complexity": 41.73,
+      "files": [
+        "farm_read_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "task_read_query.go",
+        "crop_activity_query.go",
+        "area_read_query.go",
+        "crop_event_query.go"
+      ]
+    },
+    "backend/src/growth/domain": {
+      "name": "backend/src/growth/domain",
+      "file_count": 4,
+      "total_complexity": 199.29000000000002,
+      "avg_complexity": 49.82,
+      "files": [
+        "crop_test.go",
+        "crop_events.go",
+        "crop_errors.go",
+        "crop.go"
+      ]
+    },
+    "backend/src/growth/domain/service": {
+      "name": "backend/src/growth/domain/service",
+      "file_count": 1,
+      "total_complexity": 31.95,
+      "avg_complexity": 31.95,
+      "files": [
+        "crop_service.go"
+      ]
+    },
+    "backend/src/assets/repository": {
+      "name": "backend/src/assets/repository",
+      "file_count": 1,
+      "total_complexity": 29.7,
+      "avg_complexity": 29.7,
+      "files": [
+        "repository.go"
+      ]
+    },
+    "backend/src/assets/repository/sqlite": {
+      "name": "backend/src/assets/repository/sqlite",
+      "file_count": 8,
+      "total_complexity": 277.99,
+      "avg_complexity": 34.75,
+      "files": [
+        "reservoir_event_repository.go",
+        "area_event_repository.go",
+        "area_read_repository.go",
+        "farm_read_repository.go",
+        "reservoir_read_repository.go",
+        "material_event_repository.go",
+        "farm_event_repository.go",
+        "material_read_repository.go"
+      ]
+    },
+    "backend/src/assets/repository/inmemory": {
+      "name": "backend/src/assets/repository/inmemory",
+      "file_count": 10,
+      "total_complexity": 216.44,
+      "avg_complexity": 21.64,
+      "files": [
+        "reservoir_event_repository.go",
+        "reservoir_event_repository_test.go",
+        "farm_event_repository_test.go",
+        "area_event_repository.go",
+        "area_read_repository.go",
+        "farm_read_repository.go",
+        "reservoir_read_repository.go",
+        "material_event_repository.go",
+        "farm_event_repository.go",
+        "material_read_repository.go"
+      ]
+    },
+    "backend/src/assets/repository/mysql": {
+      "name": "backend/src/assets/repository/mysql",
+      "file_count": 8,
+      "total_complexity": 277.72,
+      "avg_complexity": 34.72,
+      "files": [
+        "reservoir_event_repository.go",
+        "area_event_repository.go",
+        "area_read_repository.go",
+        "farm_read_repository.go",
+        "reservoir_read_repository.go",
+        "material_event_repository.go",
+        "farm_event_repository.go",
+        "material_read_repository.go"
+      ]
+    },
+    "backend/src/assets/decoder": {
+      "name": "backend/src/assets/decoder",
+      "file_count": 5,
+      "total_complexity": 147.73,
+      "avg_complexity": 29.55,
+      "files": [
+        "decoder.go",
+        "farm_decoder.go",
+        "material_decoder.go",
+        "reservoir_decoder.go",
+        "area_decoder.go"
+      ]
+    },
+    "backend/src/assets/server": {
+      "name": "backend/src/assets/server",
+      "file_count": 7,
+      "total_complexity": 362.46,
+      "avg_complexity": 51.78,
+      "files": [
+        "farm_subscriber.go",
+        "request_validation.go",
+        "reservoir_request_validation.go",
+        "serializer.go",
+        "file.go",
+        "farm_server.go",
+        "area_request_validation.go"
+      ]
+    },
+    "backend/src/assets/storage": {
+      "name": "backend/src/assets/storage",
+      "file_count": 2,
+      "total_complexity": 69.49000000000001,
+      "avg_complexity": 34.75,
+      "files": [
+        "in_memory.go",
+        "structures.go"
+      ]
+    },
+    "backend/src/assets/query": {
+      "name": "backend/src/assets/query",
+      "file_count": 1,
+      "total_complexity": 20.48,
+      "avg_complexity": 20.48,
+      "files": [
+        "query.go"
+      ]
+    },
+    "backend/src/assets/query/sqlite": {
+      "name": "backend/src/assets/query/sqlite",
+      "file_count": 9,
+      "total_complexity": 443.88,
+      "avg_complexity": 49.32,
+      "files": [
+        "farm_read_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "material_event_query.go",
+        "reservoir_read_query.go",
+        "area_read_query.go",
+        "reservoir_event_query.go",
+        "area_event_query.go",
+        "farm_event_query.go"
+      ]
+    },
+    "backend/src/assets/query/inmemory": {
+      "name": "backend/src/assets/query/inmemory",
+      "file_count": 9,
+      "total_complexity": 299.06,
+      "avg_complexity": 33.23,
+      "files": [
+        "farm_read_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "material_event_query.go",
+        "reservoir_read_query.go",
+        "area_read_query.go",
+        "reservoir_event_query.go",
+        "area_event_query.go",
+        "farm_event_query.go"
+      ]
+    },
+    "backend/src/assets/query/mysql": {
+      "name": "backend/src/assets/query/mysql",
+      "file_count": 9,
+      "total_complexity": 437.40999999999997,
+      "avg_complexity": 48.6,
+      "files": [
+        "farm_read_query.go",
+        "material_read_query.go",
+        "crop_read_query.go",
+        "material_event_query.go",
+        "reservoir_read_query.go",
+        "area_read_query.go",
+        "reservoir_event_query.go",
+        "area_event_query.go",
+        "farm_event_query.go"
+      ]
+    },
+    "backend/src/assets/domain": {
+      "name": "backend/src/assets/domain",
+      "file_count": 22,
+      "total_complexity": 745.2600000000002,
+      "avg_complexity": 33.88,
+      "files": [
+        "inventory_errors.go",
+        "area_events.go",
+        "material.go",
+        "farm_types_test.go",
+        "farm_validator.go",
+        "farm_validator_test.go",
+        "material_errors.go",
+        "reservoir_errors.go",
+        "farm_errors.go",
+        "material_test.go",
+        "farm.go",
+        "reservoir_test.go",
+        "farm_test.go",
+        "area_errors.go",
+        "material_types.go",
+        "area_test.go",
+        "material_events.go",
+        "reservoir_events.go",
+        "area.go",
+        "farm_types.go",
+        "reservoir.go",
+        "farm_events.go"
+      ]
+    },
+    "backend/src/assets/domain/service": {
+      "name": "backend/src/assets/domain/service",
+      "file_count": 2,
+      "total_complexity": 40.2,
+      "avg_complexity": 20.1,
+      "files": [
+        "area_service.go",
+        "reservoir_service.go"
+      ]
+    },
+    "backend/src/helper/validationhelper": {
+      "name": "backend/src/helper/validationhelper",
+      "file_count": 1,
+      "total_complexity": 24.69,
+      "avg_complexity": 24.69,
+      "files": [
+        "string.go"
+      ]
+    },
+    "backend/src/helper/paginationhelper": {
+      "name": "backend/src/helper/paginationhelper",
+      "file_count": 1,
+      "total_complexity": 24.96,
+      "avg_complexity": 24.96,
+      "files": [
+        "pagination.go"
+      ]
+    },
+    "backend/src/helper/stringhelper": {
+      "name": "backend/src/helper/stringhelper",
+      "file_count": 1,
+      "total_complexity": 7.81,
+      "avg_complexity": 7.81,
+      "files": [
+        "string.go"
+      ]
+    },
+    "backend/src/helper/structhelper": {
+      "name": "backend/src/helper/structhelper",
+      "file_count": 1,
+      "total_complexity": 8.12,
+      "avg_complexity": 8.12,
+      "files": [
+        "struct.go"
+      ]
+    },
+    "backend/src/helper/mathhelper": {
+      "name": "backend/src/helper/mathhelper",
+      "file_count": 2,
+      "total_complexity": 22.990000000000002,
+      "avg_complexity": 11.5,
+      "files": [
+        "math_test.go",
+        "math.go"
+      ]
+    },
+    "backend/src/helper/imagehelper": {
+      "name": "backend/src/helper/imagehelper",
+      "file_count": 1,
+      "total_complexity": 14.12,
+      "avg_complexity": 14.12,
+      "files": [
+        "image.go"
+      ]
+    },
+    "frontend": {
+      "name": "frontend",
+      "file_count": 1,
+      "total_complexity": 0.7,
+      "avg_complexity": 0.7,
+      "files": [
+        "next-env.d.ts"
+      ]
+    },
+    "frontend/pages/api": {
+      "name": "frontend/pages/api",
+      "file_count": 1,
+      "total_complexity": 8.36,
+      "avg_complexity": 8.36,
+      "files": [
+        "hello.ts"
+      ]
+    },
+    "frontend/types": {
+      "name": "frontend/types",
+      "file_count": 1,
+      "total_complexity": 5.85,
+      "avg_complexity": 5.85,
+      "files": [
+        "iNavData.tsx"
+      ]
+    },
+    "frontend/components": {
+      "name": "frontend/components",
+      "file_count": 8,
+      "total_complexity": 144.53,
+      "avg_complexity": 18.07,
+      "files": [
+        "Footer.tsx",
+        "Panel.tsx",
+        "Layout.tsx",
+        "Sidebar.tsx",
+        "TableTaskItem.tsx",
+        "ButtonIcon.tsx",
+        "PanelArea.tsx",
+        "ModalContainer.tsx"
+      ]
+    },
+    "frontend/hooks": {
+      "name": "frontend/hooks",
+      "file_count": 1,
+      "total_complexity": 25.61,
+      "avg_complexity": 25.61,
+      "files": [
+        "useModal.tsx"
+      ]
+    },
+    "frontend/data": {
+      "name": "frontend/data",
+      "file_count": 1,
+      "total_complexity": 40.79,
+      "avg_complexity": 40.79,
+      "files": [
+        "index.tsx"
+      ]
+    },
+    "frontend/pages": {
+      "name": "frontend/pages",
+      "file_count": 8,
+      "total_complexity": 423.46999999999997,
+      "avg_complexity": 52.93,
+      "files": [
+        "index.tsx",
+        "account.tsx",
+        "reservoirs.tsx",
+        "areas.tsx",
+        "tasks.tsx",
+        "crops.tsx",
+        "materials.tsx",
+        "_app.tsx"
+      ]
+    },
+    "frontend/pages/auth": {
+      "name": "frontend/pages/auth",
+      "file_count": 2,
+      "total_complexity": 74.76,
+      "avg_complexity": 37.38,
+      "files": [
+        "register.tsx",
+        "signin.tsx"
+      ]
+    },
+    "frontend/pages/areas": {
+      "name": "frontend/pages/areas",
+      "file_count": 1,
+      "total_complexity": 69.48,
+      "avg_complexity": 69.48,
+      "files": [
+        "[id].tsx"
+      ]
+    },
+    "frontend/pages/reservoirs": {
+      "name": "frontend/pages/reservoirs",
+      "file_count": 1,
+      "total_complexity": 67.83,
+      "avg_complexity": 67.83,
+      "files": [
+        "[id].tsx"
+      ]
+    },
+    "frontend/pages/crops": {
+      "name": "frontend/pages/crops",
+      "file_count": 1,
+      "total_complexity": 70.0,
+      "avg_complexity": 70.0,
+      "files": [
+        "[id].tsx"
+      ]
+    }
+  },
+  "statistics": {
+    "total_files": 251,
+    "total_folders": 72,
+    "avg_complexity": 34.95,
+    "maintainability_score": 65.05,
+    "high_complexity_count": 38,
+    "medium_complexity_count": 88,
+    "low_complexity_count": 125
+  },
+  "complexity_peaks": [
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/sqlite/crop_read_query.go",
+      "folder": "backend/src/growth/query/sqlite",
+      "language": "go",
+      "metrics": {
+        "lines": 864,
+        "functions": 16,
+        "nesting_depth": 8,
+        "file_size": 26396,
+        "todo_count": 4,
+        "complexity_score": 100.0
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/mysql/crop_read_query.go",
+      "folder": "backend/src/growth/query/mysql",
+      "language": "go",
+      "metrics": {
+        "lines": 828,
+        "functions": 16,
+        "nesting_depth": 8,
+        "file_size": 25621,
+        "todo_count": 4,
+        "complexity_score": 100.0
+      }
+    },
+    {
+      "name": "growth_server.go",
+      "path": "backend/src/growth/server/growth_server.go",
+      "folder": "backend/src/growth/server",
+      "language": "go",
+      "metrics": {
+        "lines": 997,
+        "functions": 21,
+        "nesting_depth": 4,
+        "file_size": 34099,
+        "todo_count": 3,
+        "complexity_score": 95.0
+      }
+    },
+    {
+      "name": "farm_server.go",
+      "path": "backend/src/assets/server/farm_server.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 1382,
+        "functions": 30,
+        "nesting_depth": 4,
+        "file_size": 48324,
+        "todo_count": 7,
+        "complexity_score": 95.0
+      }
+    },
+    {
+      "name": "crop.go",
+      "path": "backend/src/growth/domain/crop.go",
+      "folder": "backend/src/growth/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 999,
+        "functions": 30,
+        "nesting_depth": 5,
+        "file_size": 27705,
+        "todo_count": 0,
+        "complexity_score": 85.0
+      }
+    },
+    {
+      "name": "serializer.go",
+      "path": "backend/src/assets/server/serializer.go",
+      "folder": "backend/src/assets/server",
+      "language": "go",
+      "metrics": {
+        "lines": 605,
+        "functions": 23,
+        "nesting_depth": 5,
+        "file_size": 18943,
+        "todo_count": 0,
+        "complexity_score": 85.0
+      }
+    },
+    {
+      "name": "task_server.go",
+      "path": "backend/src/tasks/server/task_server.go",
+      "folder": "backend/src/tasks/server",
+      "language": "go",
+      "metrics": {
+        "lines": 629,
+        "functions": 15,
+        "nesting_depth": 4,
+        "file_size": 21929,
+        "todo_count": 0,
+        "complexity_score": 80.0
+      }
+    },
+    {
+      "name": "area.go",
+      "path": "backend/src/assets/domain/area.go",
+      "folder": "backend/src/assets/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 366,
+        "functions": 20,
+        "nesting_depth": 3,
+        "file_size": 8721,
+        "todo_count": 1,
+        "complexity_score": 78.72
+      }
+    },
+    {
+      "name": "task.go",
+      "path": "backend/src/tasks/domain/task.go",
+      "folder": "backend/src/tasks/domain",
+      "language": "go",
+      "metrics": {
+        "lines": 303,
+        "functions": 18,
+        "nesting_depth": 4,
+        "file_size": 7464,
+        "todo_count": 0,
+        "complexity_score": 77.46
+      }
+    },
+    {
+      "name": "crop_read_query.go",
+      "path": "backend/src/growth/query/inmemory/crop_read_query.go",
+      "folder": "backend/src/growth/query/inmemory",
+      "language": "go",
+      "metrics": {
+        "lines": 293,
+        "functions": 10,
+        "nesting_depth": 8,
+        "file_size": 8494,
+        "todo_count": 0,
+        "complexity_score": 75.16
+      }
+    }
+  ]
+}

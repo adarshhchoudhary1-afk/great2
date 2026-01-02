@@ -1,0 +1,198 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codebase Complexity Terrain - Three.js Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loading-overlay">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h2>Analyzing Codebase</h2>
+            <p>Preparing complexity terrain...</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                </svg>
+            </div>
+            <h1>Codebase Terrain</h1>
+            <span class="project-name">Tania Farm Management</span>
+        </div>
+        <div class="header-center">
+            <div class="stats-row">
+                <div class="stat-item">
+                    <span class="stat-value" id="total-files">0</span>
+                    <span class="stat-label">Files</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="total-folders">0</span>
+                    <span class="stat-label">Folders</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="maintainability-score">0</span>
+                    <span class="stat-label">Maintainability</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <button class="btn btn-icon" id="btn-reset-view" title="Reset View">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+                    <path d="M3 3v5h5"/>
+                </svg>
+            </button>
+            <button class="btn btn-icon" id="btn-toggle-hotspots" title="Toggle Hotspots">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2v20M2 12h20"/>
+                    <circle cx="12" cy="12" r="10"/>
+                </svg>
+            </button>
+            <button class="btn btn-icon" id="btn-toggle-flatten" title="Flatten Low-Risk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M3 15h18"/>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Info Panel -->
+    <div class="info-panel" id="info-panel">
+        <div class="panel-header">
+            <h3>File Details</h3>
+            <button class="btn btn-icon btn-close" id="btn-close-panel">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"/>
+                    <line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+            </button>
+        </div>
+        <div class="panel-content">
+            <div class="file-path" id="file-path">-</div>
+            <div class="complexity-badge" id="complexity-badge">
+                <span class="complexity-value">-</span>
+                <span class="complexity-label">Complexity</span>
+            </div>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="6" y1="3" x2="6" y2="15"/>
+                            <line x1="18" y1="3" x2="18" y2="15"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value" id="metric-lines">-</span>
+                        <span class="metric-label">Lines</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"/>
+                            <polyline points="8 6 2 12 8 18"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value" id="metric-functions">-</span>
+                        <span class="metric-label">Functions</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="7" height="7"/>
+                            <rect x="14" y="3" width="7" height="7"/>
+                            <rect x="14" y="14" width="7" height="7"/>
+                            <rect x="3" y="14" width="7" height="7"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value" id="metric-nesting">-</span>
+                        <span class="metric-label">Nesting</span>
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                            <polyline points="14 2 14 8 20 8"/>
+                        </svg>
+                    </div>
+                    <div class="metric-info">
+                        <span class="metric-value" id="metric-size">-</span>
+                        <span class="metric-label">Size (KB)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="refactor-section" id="refactor-section" style="display: none;">
+                <h4>Refactor Candidate</h4>
+                <p>This file has high complexity. Consider breaking it down into smaller, focused modules.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend" id="legend">
+        <h4>Complexity Legend</h4>
+        <div class="legend-gradient"></div>
+        <div class="legend-labels">
+            <span>Low</span>
+            <span>Medium</span>
+            <span>High</span>
+        </div>
+        <div class="legend-items">
+            <div class="legend-item">
+                <span class="legend-color low"></span>
+                <span>0-30: Well-structured</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color medium"></span>
+                <span>30-60: Needs attention</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color high"></span>
+                <span>60+: Refactor candidate</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Complexity Peaks Panel -->
+    <div class="peaks-panel" id="peaks-panel">
+        <h4>Complexity Peaks</h4>
+        <div class="peaks-list" id="peaks-list">
+            <!-- Populated dynamically -->
+        </div>
+    </div>
+
+    <!-- Controls Hint -->
+    <div class="controls-hint">
+        <span>Drag to pan</span>
+        <span>Scroll to zoom</span>
+        <span>Right-drag to rotate</span>
+    </div>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
